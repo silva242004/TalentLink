@@ -9,7 +9,7 @@ Hecha con Ionic + React + Capacitor y Firebase. Proyecto final de Desarrollo Mó
 |---|---|---|
 | Lucas Garcia | Identidad, perfil, rutas y administración | `develop-Lucas` |
 | Laura Campo | Vacantes, búsqueda, postulaciones y geolocalización | `develop-Laura` |
-| Alex Silva | Chat en tiempo real, hoja de vida y código QR | `develop-Alex` |
+| Alex Silv | Chat en tiempo real, hoja de vida y código QR | `develop-Alex` |
 
 ## Prototipo
 
