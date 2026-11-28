@@ -1,6 +1,6 @@
 # TalentLink
 
-App móvil tipo LinkedIn simplificado para conectar estudiantes con reclutadores.
+App móvil estilo LinkedIn simplificado para conectar estudiantes con reclutadores.
 Hecha con Ionic + React + Capacitor y Firebase. Proyecto final de Desarrollo Móvil, Universidad Autónoma de Occidente.
 
 ## Integrantes
