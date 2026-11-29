@@ -20,7 +20,7 @@ Prototipo hecho con IA en Lovable:
 
 ## Repositorio y ramas
 
-Repositorio: https://github.com/Mity619/TalentLink
+Repositorio: https://github.com/silva242004/TalentLink
 
 - `main`: versión de entrega.
 - `develop`: integración. Cada rama personal se mezcla aquí por Pull Request.
